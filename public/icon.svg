@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="124" fill="#0A2342" />
+
+  <!-- 2x2 Minimalist ShopTool Modular Utility Grid -->
+  <!-- Top-left: QR Finder Square -->
+  <rect x="121" y="121" width="102" height="102" rx="22" stroke="#FFFFFF" stroke-width="26" />
+  <rect x="152" y="152" width="40" height="40" rx="11" fill="#DCEEFF" />
+
+  <!-- Top-right: Soft Sky-Blue Precision Dot (Tool Accent) -->
+  <circle cx="340" cy="172" r="64" fill="#DCEEFF" />
+  <path d="M340 140V204M308 172H372" stroke="#0A2342" stroke-width="22" stroke-linecap="round" />
+
+  <!-- Bottom-left: Clean Calculator / Unit Scale Tile -->
+  <rect x="108" y="276" width="128" height="128" rx="34" fill="#DCEEFF" />
+  <path d="M144 322H200" stroke="#0A2342" stroke-width="22" stroke-linecap="round" />
+  <path d="M144 358H182" stroke="#0A2342" stroke-opacity="0.55" stroke-width="20" stroke-linecap="round" />
+
+  <!-- Bottom-right: Solid Crisp White Action Tile -->
+  <rect x="276" y="276" width="128" height="128" rx="34" fill="#FFFFFF" />
+  <path d="M316 364L364 316M364 316H326M364 316V354" stroke="#0A2342" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

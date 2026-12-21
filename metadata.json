@@ -1,0 +1,6 @@
+{
+  "name": "ShopTool — Dynamic QR & Unit Calculator",
+  "description": "Fast offline UPI dynamic QR generator and two-way unit rate calculator tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
